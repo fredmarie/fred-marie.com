@@ -21,22 +21,47 @@
   "@context": "https://schema.org",
   "@graph": [
     {
+      "@type": "Person",
+      "@id": "https://fred-marie.com/#person",
+      "name": "Frédéric Marie",
+      "alternateName": "Fred Marie",
+      "jobTitle": "Photojournalist",
+      "url": "https://fred-marie.com/"
+    },
+    {
       "@type": "ImageGallery",
       "@id": "https://fred-marie.com/portfolio/defense-show/#gallery",
       "url": "https://fred-marie.com/portfolio/defense-show/",
       "name": "Defense Show",
       "inLanguage": "en",
       "description": "The marketplace of modern war: defence trade fairs photographed by Fred Marie — Eurosatory, Euronaval and the world’s arms shows, where weapons are displayed like sculpture.",
-      "author": { "@id": "https://fred-marie.com/#person" },
+      "author": {
+        "@id": "https://fred-marie.com/#person"
+      },
       "image": "https://fred-marie.com/images/projets/defense-show-cover.webp"
     },
     {
       "@type": "BreadcrumbList",
       "@id": "https://fred-marie.com/portfolio/defense-show/#breadcrumb",
       "itemListElement": [
-        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://fred-marie.com/" },
-        { "@type": "ListItem", "position": 2, "name": "Portfolio", "item": "https://fred-marie.com/#portfolio" },
-        { "@type": "ListItem", "position": 3, "name": "Defense Show", "item": "https://fred-marie.com/portfolio/defense-show/" }
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://fred-marie.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Portfolio",
+          "item": "https://fred-marie.com/#portfolio"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Defense Show",
+          "item": "https://fred-marie.com/portfolio/defense-show/"
+        }
       ]
     }
   ]

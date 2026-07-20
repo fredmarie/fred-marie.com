@@ -21,22 +21,47 @@
   "@context": "https://schema.org",
   "@graph": [
     {
+      "@type": "Person",
+      "@id": "https://fred-marie.com/#person",
+      "name": "Frédéric Marie",
+      "alternateName": "Fred Marie",
+      "jobTitle": "Photojournalist",
+      "url": "https://fred-marie.com/"
+    },
+    {
       "@type": "ImageGallery",
       "@id": "https://fred-marie.com/portfolio/foreign-legion/#gallery",
       "url": "https://fred-marie.com/portfolio/foreign-legion/",
       "name": "Foreign Legion",
       "inLanguage": "en",
       "description": "Inside the French Foreign Legion’s school: recruits from around the world become legionnaires, photographed by Fred Marie — instruction, marches, and the white képi ceremony.",
-      "author": { "@id": "https://fred-marie.com/#person" },
+      "author": {
+        "@id": "https://fred-marie.com/#person"
+      },
       "image": "https://fred-marie.com/images/projets/foreign-legion-cover.webp"
     },
     {
       "@type": "BreadcrumbList",
       "@id": "https://fred-marie.com/portfolio/foreign-legion/#breadcrumb",
       "itemListElement": [
-        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://fred-marie.com/" },
-        { "@type": "ListItem", "position": 2, "name": "Portfolio", "item": "https://fred-marie.com/#portfolio" },
-        { "@type": "ListItem", "position": 3, "name": "Foreign Legion", "item": "https://fred-marie.com/portfolio/foreign-legion/" }
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://fred-marie.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Portfolio",
+          "item": "https://fred-marie.com/#portfolio"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Foreign Legion",
+          "item": "https://fred-marie.com/portfolio/foreign-legion/"
+        }
       ]
     }
   ]

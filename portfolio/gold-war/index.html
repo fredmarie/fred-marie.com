@@ -21,22 +21,47 @@
   "@context": "https://schema.org",
   "@graph": [
     {
+      "@type": "Person",
+      "@id": "https://fred-marie.com/#person",
+      "name": "Frédéric Marie",
+      "alternateName": "Fred Marie",
+      "jobTitle": "Photojournalist",
+      "url": "https://fred-marie.com/"
+    },
+    {
       "@type": "ImageGallery",
       "@id": "https://fred-marie.com/portfolio/gold-war/#gallery",
       "url": "https://fred-marie.com/portfolio/gold-war/",
       "name": "Gold War in French Guiana",
       "inLanguage": "en",
       "description": "Operation Harpie in French Guiana: the French army’s jungle war against illegal gold mining, photographed by Fred Marie on the rivers and in the rainforest.",
-      "author": { "@id": "https://fred-marie.com/#person" },
+      "author": {
+        "@id": "https://fred-marie.com/#person"
+      },
       "image": "https://fred-marie.com/images/projets/gold-war-cover.webp"
     },
     {
       "@type": "BreadcrumbList",
       "@id": "https://fred-marie.com/portfolio/gold-war/#breadcrumb",
       "itemListElement": [
-        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://fred-marie.com/" },
-        { "@type": "ListItem", "position": 2, "name": "Portfolio", "item": "https://fred-marie.com/#portfolio" },
-        { "@type": "ListItem", "position": 3, "name": "Gold War in French Guiana", "item": "https://fred-marie.com/portfolio/gold-war/" }
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://fred-marie.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Portfolio",
+          "item": "https://fred-marie.com/#portfolio"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Gold War in French Guiana",
+          "item": "https://fred-marie.com/portfolio/gold-war/"
+        }
       ]
     }
   ]

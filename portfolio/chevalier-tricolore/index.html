@@ -21,22 +21,47 @@
   "@context": "https://schema.org",
   "@graph": [
     {
+      "@type": "Person",
+      "@id": "https://fred-marie.com/#person",
+      "name": "Frédéric Marie",
+      "alternateName": "Fred Marie",
+      "jobTitle": "Photojournalist",
+      "url": "https://fred-marie.com/"
+    },
+    {
       "@type": "ImageGallery",
       "@id": "https://fred-marie.com/portfolio/chevalier-tricolore/#gallery",
       "url": "https://fred-marie.com/portfolio/chevalier-tricolore/",
       "name": "Chevalier Tricolore",
       "inLanguage": "en",
       "description": "Exercise Chevalier Tricolore in the Canadian winter: French mountain troops train with Canadian soldiers in Quebec, photographed by Fred Marie.",
-      "author": { "@id": "https://fred-marie.com/#person" },
+      "author": {
+        "@id": "https://fred-marie.com/#person"
+      },
       "image": "https://fred-marie.com/images/projets/chevalier-tricolore-cover.webp"
     },
     {
       "@type": "BreadcrumbList",
       "@id": "https://fred-marie.com/portfolio/chevalier-tricolore/#breadcrumb",
       "itemListElement": [
-        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://fred-marie.com/" },
-        { "@type": "ListItem", "position": 2, "name": "Portfolio", "item": "https://fred-marie.com/#portfolio" },
-        { "@type": "ListItem", "position": 3, "name": "Chevalier Tricolore", "item": "https://fred-marie.com/portfolio/chevalier-tricolore/" }
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://fred-marie.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Portfolio",
+          "item": "https://fred-marie.com/#portfolio"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Chevalier Tricolore",
+          "item": "https://fred-marie.com/portfolio/chevalier-tricolore/"
+        }
       ]
     }
   ]

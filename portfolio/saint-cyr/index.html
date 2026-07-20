@@ -21,22 +21,47 @@
   "@context": "https://schema.org",
   "@graph": [
     {
+      "@type": "Person",
+      "@id": "https://fred-marie.com/#person",
+      "name": "Frédéric Marie",
+      "alternateName": "Fred Marie",
+      "jobTitle": "Photojournalist",
+      "url": "https://fred-marie.com/"
+    },
+    {
       "@type": "ImageGallery",
       "@id": "https://fred-marie.com/portfolio/saint-cyr/#gallery",
       "url": "https://fred-marie.com/portfolio/saint-cyr/",
       "name": "Saint-Cyr",
       "inLanguage": "en",
       "description": "Saint-Cyr, France’s military academy at Coëtquidan, photographed by Fred Marie: cadets between lecture halls and fields, and the annual Austerlitz reenactment.",
-      "author": { "@id": "https://fred-marie.com/#person" },
+      "author": {
+        "@id": "https://fred-marie.com/#person"
+      },
       "image": "https://fred-marie.com/images/projets/saint-cyr-cover.webp"
     },
     {
       "@type": "BreadcrumbList",
       "@id": "https://fred-marie.com/portfolio/saint-cyr/#breadcrumb",
       "itemListElement": [
-        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://fred-marie.com/" },
-        { "@type": "ListItem", "position": 2, "name": "Portfolio", "item": "https://fred-marie.com/#portfolio" },
-        { "@type": "ListItem", "position": 3, "name": "Saint-Cyr", "item": "https://fred-marie.com/portfolio/saint-cyr/" }
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://fred-marie.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Portfolio",
+          "item": "https://fred-marie.com/#portfolio"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Saint-Cyr",
+          "item": "https://fred-marie.com/portfolio/saint-cyr/"
+        }
       ]
     }
   ]

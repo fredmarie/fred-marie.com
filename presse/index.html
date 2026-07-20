@@ -21,20 +21,40 @@
   "@context": "https://schema.org",
   "@graph": [
     {
+      "@type": "Person",
+      "@id": "https://fred-marie.com/#person",
+      "name": "Frédéric Marie",
+      "alternateName": "Fred Marie",
+      "jobTitle": "Photojournalist",
+      "url": "https://fred-marie.com/"
+    },
+    {
       "@type": "CollectionPage",
       "@id": "https://fred-marie.com/presse/#page",
       "url": "https://fred-marie.com/presse/",
       "name": "Publications",
       "inLanguage": "en",
       "description": "Photographs and reports by Fred Marie published in the French and international press.",
-      "about": { "@id": "https://fred-marie.com/#person" }
+      "about": {
+        "@id": "https://fred-marie.com/#person"
+      }
     },
     {
       "@type": "BreadcrumbList",
       "@id": "https://fred-marie.com/presse/#breadcrumb",
       "itemListElement": [
-        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://fred-marie.com/" },
-        { "@type": "ListItem", "position": 2, "name": "Publications", "item": "https://fred-marie.com/presse/" }
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://fred-marie.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Publications",
+          "item": "https://fred-marie.com/presse/"
+        }
       ]
     }
   ]

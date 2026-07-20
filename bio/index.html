@@ -25,7 +25,24 @@
       "@id": "https://fred-marie.com/bio/#page",
       "url": "https://fred-marie.com/bio/",
       "inLanguage": "en",
-      "mainEntity": { "@id": "https://fred-marie.com/#person" }
+      "mainEntity": {
+        "@type": "Person",
+        "@id": "https://fred-marie.com/#person",
+        "name": "Frédéric Marie",
+        "alternateName": "Fred Marie",
+        "jobTitle": "Photojournalist",
+        "description": "French journalist, photojournalist and author whose work explores armed forces, military institutions and contemporary warfare. Editor-in-chief of Défense Zone, founder of Collectif DR.",
+        "url": "https://fred-marie.com/",
+        "image": "https://fred-marie.com/images/portrait-fred-marie.webp",
+        "nationality": "FR",
+        "award": "Prix Sergent Sébastien Vermeille",
+        "sameAs": [
+          "https://www.linkedin.com/in/fred-marie/",
+          "https://www.instagram.com/destinationreportage",
+          "https://www.youtube.com/c/fredmariedestinationreportage",
+          "https://www.facebook.com/FredMariePhotojournaliste"
+        ]
+      }
     },
     {
       "@type": "VideoObject",
@@ -36,14 +53,26 @@
       "contentUrl": "https://www.youtube.com/watch?v=DQ_e6GKaJeI",
       "embedUrl": "https://www.youtube-nocookie.com/embed/DQ_e6GKaJeI",
       "inLanguage": "fr",
-      "author": { "@id": "https://fred-marie.com/#person" }
+      "author": {
+        "@id": "https://fred-marie.com/#person"
+      }
     },
     {
       "@type": "BreadcrumbList",
       "@id": "https://fred-marie.com/bio/#breadcrumb",
       "itemListElement": [
-        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://fred-marie.com/" },
-        { "@type": "ListItem", "position": 2, "name": "About", "item": "https://fred-marie.com/bio/" }
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://fred-marie.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "About",
+          "item": "https://fred-marie.com/bio/"
+        }
       ]
     }
   ]
